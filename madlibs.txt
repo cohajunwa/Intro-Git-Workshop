@@ -1,2 +1,17 @@
 Fill in the blanks below and commit your masterpiece!
 
+It all started when ___ [person's name] decided to write a ___ [adjective] new computer program.
+
+The goal was simple: every time a user clicked ___ [noun], the app would automatically ___ [verb].
+
+Everything was going great until ___ [person's name] started ___ [verb ending in -ing] the code five minutes before ___ [event/deadline].
+
+After spending ___ [number] minutes staring at the screen in ___ [emotion], ___ [person's name] finally asked ___ [person's name] for help.
+
+___ [Person's name] advice was to ___ [verb] the ___ [noun], which sounded ___ [adjective] at the time.
+
+Unfortunately, it made things much worse and introduced a bug that caused ___ [plural noun] to ___ [verb].
+
+By the end of the day, the app had crashed ___ [number] times, deleted all the ___ [plural noun], and somehow sent ___ [number] emails to ___ [person/group name].
+
+In the end, ___ [person's name] fixed the problem by ___ [verb ending in -ing] one line of code.
