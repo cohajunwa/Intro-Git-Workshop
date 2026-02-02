@@ -14,4 +14,4 @@ Unfortunately, it made things much worse and introduced a bug that caused monste
 
 By the end of the day, the app had crashed 12 times, deleted all the prophecies, and somehow sent 400 emails to the Olympian Council.
 
-In the end, Annabeth Chase fixed the problem by deleting one line of code.
+In the end, Annabeth fixed the problem by deleting one line of code.
